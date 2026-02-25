@@ -15,4 +15,13 @@ let reversedString = "";
 
 // Your code here
 
+const stringReversal = () => {
+    try{ reversedString = inputString.split('').reverse().join('') }
+    catch(e) {
+        console.log(e);
+        // [Error: Uh oh!]
+    }
+};
+
+stringReversal();
 console.log(reversedString);
